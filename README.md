@@ -21,6 +21,7 @@ On Ubuntu 20.04 and 18.04 LTS, loading the following packages worked for me:
 	sudo apt install make      
 	sudo apt install git
 	sudo apt install texlive-latex-extra
+	sudo apt install --no-install-recommends texlive-fonts-extra
 
 I suspect the same (above) would work on 16.04 as well.
 
